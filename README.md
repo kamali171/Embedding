@@ -38,3 +38,7 @@ and semantic similarity search.
 Explored how text is converted into vector
 representations and how similar content can
 be retrieved using vector search.
+
+
+## Author
+Kamali K
