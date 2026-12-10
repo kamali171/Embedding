@@ -1,0 +1,6 @@
+
+__pycache__/
+*.pyc
+vectordb/
+faiss_index.bin
+.env
